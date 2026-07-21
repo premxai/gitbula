@@ -27,7 +27,7 @@ const mono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Gitbula · The nebula of your GitHub stars",
+    default: "Gitbula",
     template: "%s · Gitbula",
   },
   description:

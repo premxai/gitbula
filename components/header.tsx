@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { LogoMark } from "@/components/logo-mark";
 
 export function Header() {
   return (
@@ -7,13 +8,11 @@ export function Header() {
       <div className="container-editorial flex h-[76px] items-center justify-between gap-6">
         <Link
           href="/"
-          className="flex items-center gap-2.5 text-[#15223D]"
+          className="flex items-center gap-2 text-[#10256F]"
           aria-label="Gitbula home"
         >
-          <span className="text-xl leading-none" aria-hidden>
-            ✦
-          </span>
-          <span className="font-display text-[25px] font-medium tracking-[-0.025em]">
+          <LogoMark className="h-10 w-10 shrink-0" />
+          <span className="font-display text-[29px] font-medium tracking-[-0.035em]">
             Gitbula
           </span>
         </Link>

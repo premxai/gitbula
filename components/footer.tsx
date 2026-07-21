@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LogoMark } from "@/components/logo-mark";
 
 function GitHubMark({ className }: { className?: string }) {
   return (
@@ -13,9 +14,9 @@ export function Footer() {
     <footer className="border-t border-border-subtle bg-[#FFFDF8]">
       <div className="container-editorial flex flex-col gap-8 py-12 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <p className="flex items-center gap-2 font-display text-[24px] font-medium text-text-primary">
-            <span aria-hidden>✦</span>
-            Gitbula
+          <p className="flex items-center gap-2 font-display text-[26px] font-medium text-[#10256F]">
+            <LogoMark className="h-10 w-10 shrink-0" />
+            <span>Gitbula</span>
           </p>
           <p className="mt-1 text-[14px] text-text-muted">
             The nebula of your GitHub stars.

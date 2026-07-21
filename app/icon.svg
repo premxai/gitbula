@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientTransform="translate(64 64) rotate(90) scale(38)">
+      <stop stop-color="#FFF5D8"/>
+      <stop offset=".28" stop-color="#FFBC9F"/>
+      <stop offset=".58" stop-color="#7465EE"/>
+      <stop offset="1" stop-color="#10256F"/>
+    </radialGradient>
+    <linearGradient id="orbit" x1="19" y1="24" x2="111" y2="105">
+      <stop stop-color="#7064E8"/>
+      <stop offset=".52" stop-color="#A58EFF"/>
+      <stop offset="1" stop-color="#F1A7AD"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#FFFDF8"/>
+  <path d="M29 57A40 40 0 0 1 51 24M77 19A40 40 0 0 1 104 52M104 75a40 40 0 0 1-28 32M53 108A40 40 0 0 1 24 79" stroke="url(#orbit)" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M64 19c3 27 8 40 37 45-29 4-34 18-37 45-3-27-8-41-37-45 29-5 34-18 37-45Z" fill="url(#core)" stroke="#24347D" stroke-width="1.1"/>
+  <path d="M64 43c1.6 12 5.2 18 17 21-11.8 2.4-15.4 8.8-17 21-1.6-12.2-5.2-18.6-17-21 11.8-3 15.4-9 17-21Z" fill="#FFE8C4"/>
+  <circle cx="94" cy="34" r="7" fill="#7768E7" stroke="#5A4DC8"/>
+  <circle cx="24" cy="94" r="6.5" fill="#F3A5AB" stroke="#E58F98"/>
+  <path d="M31 18c.7 5.2 2.7 7.2 7.7 8-5 .8-7 2.8-7.7 8-.8-5.2-2.8-7.2-7.8-8 5-.8 7-2.8 7.8-8Z" fill="#7567E8"/>
+  <path d="M95 76c.8 6 3 8.2 8.7 9.1-5.7.9-7.9 3.1-8.7 9.1-.9-6-3.1-8.2-8.8-9.1 5.7-.9 7.9-3.1 8.8-9.1Z" fill="#27377E"/>
+</svg>
