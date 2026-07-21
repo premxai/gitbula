@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Gitbula
 
-## Getting Started
+The nebula of your GitHub stars — a searchable, filterable, shareable gallery of any public starred library.
 
-First, run the development server:
+## Permanent links
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Every collection lives at a stable URL:
+
+```
+https://your-domain/u/{username}
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Enter a public GitHub username, open its collection, and bookmark the resulting
+`/u/username` page. No account or OAuth connection is required.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Quick start
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm install
+cp .env.example .env.local
+npm run dev
+```
 
-## Learn More
+Open [http://localhost:3000](http://localhost:3000).
 
-To learn more about Next.js, take a look at the following resources:
+### Environment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `GITHUB_TOKEN` is optional and raises server-side GitHub API rate limits.
+- `NEXT_PUBLIC_APP_URL` is optional and sets the canonical/Open Graph base URL.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Analytics
 
-## Deploy on Vercel
+Gitbula includes Vercel Web Analytics. Deploy to Vercel and enable Analytics for
+the project to see page views, visitors, username searches, collection views,
+saved collections, and copied permanent links.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Scripts
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `npm run dev` — development server
+- `npm run build` — production build
+- `npm run start` — start production server
+- `npm run lint` — ESLint
+- `npm run typecheck` — `tsc --noEmit`
+
+## Routes
+
+- `/` — homepage and public username search
+- `/u/[username]` — permanent collection gallery
+- `POST /api/github/import` — programmatic import
+
+## Notes
+
+- GitHub API calls run **server-side only**. Tokens never ship to the client.
+- Categories are deterministic keyword maps — no AI on every page load.
+- Filters, sort, search, and view mode sync to URL query params.
