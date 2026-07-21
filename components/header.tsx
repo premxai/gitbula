@@ -36,7 +36,7 @@ export function Header() {
           href="/#observe"
           className="inline-flex h-[44px] items-center gap-2 rounded-[18px] bg-[#5D55E7] px-5 text-[15px] font-semibold text-white transition-all hover:scale-[1.02] hover:bg-[#5046D4]"
         >
-          Open nebula
+          Open your Gitbula
           <ArrowRight className="h-4 w-4" aria-hidden />
         </Link>
       </div>

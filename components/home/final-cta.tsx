@@ -21,7 +21,7 @@ export function FinalCta() {
           <div className="relative flex min-h-[210px] flex-col items-start justify-center gap-6 px-8 py-10 text-left sm:flex-row sm:items-center sm:justify-between sm:px-12">
             <div>
               <h2 className="font-display text-[clamp(2.25rem,4vw,3.25rem)] font-light leading-[1.05] tracking-[-0.02em] text-[#15223D]">
-                Ready to open your nebula?
+                Ready to open your Gitbula?
               </h2>
               <p className="mt-3 max-w-md text-[15px] leading-relaxed text-[#4F5B73]">
                 Enter your username to open a permanent, searchable collection
@@ -32,7 +32,7 @@ export function FinalCta() {
               href="/#observe"
               className="inline-flex h-12 items-center gap-2 rounded-full bg-accent px-6 text-[15px] font-semibold text-white transition-all hover:scale-[1.02] hover:bg-accent-hover"
             >
-              Open your nebula
+              Open your Gitbula
               <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
           </div>

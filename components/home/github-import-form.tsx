@@ -108,7 +108,7 @@ export function GitHubImportForm({
             ) : (
               <Sparkles className="h-4 w-4" aria-hidden />
             )}
-            {pending ? "Opening…" : "Open nebula"}
+            {pending ? "Opening…" : "Open your Gitbula"}
           </button>
         </div>
         {error ? (

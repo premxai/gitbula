@@ -83,7 +83,7 @@ export function HeroConnectForm({
               <Loader2 className="h-4 w-4 animate-spin" aria-hidden />
             ) : (
               <>
-                Open nebula
+                Open your Gitbula
                 <ArrowRight className="h-4 w-4" aria-hidden />
               </>
             )}
