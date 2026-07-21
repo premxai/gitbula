@@ -20,6 +20,7 @@ export async function generateMetadata({
   const title = `${username}'s GitHub Stars`;
   const description = `Explore and search repositories starred by ${username} on GitHub.`;
   const url = absoluteUrl(`/u/${username}`);
+  const image = absoluteUrl(`/u/${username}/opengraph-image`);
 
   return {
     title,
@@ -30,11 +31,20 @@ export async function generateMetadata({
       description,
       url,
       type: "profile",
+      images: [
+        {
+          url: image,
+          width: 1200,
+          height: 630,
+          alt: `${username}'s GitHub star collection on Gitbula`,
+        },
+      ],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title: `${title} · Gitbula`,
       description,
+      images: [image],
     },
   };
 }

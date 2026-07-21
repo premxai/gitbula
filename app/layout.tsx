@@ -41,12 +41,21 @@ export const metadata: Metadata = {
       "The nebula of your GitHub stars: searchable, filterable, shareable.",
     type: "website",
     siteName: "Gitbula",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Gitbula, the nebula of your GitHub stars",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Gitbula",
     description:
       "The nebula of your GitHub stars: searchable, filterable, shareable.",
+    images: ["/opengraph-image"],
   },
 };
 
